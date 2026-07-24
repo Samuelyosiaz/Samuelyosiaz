@@ -9,7 +9,7 @@ I'm Samuel Yosiaz Sandoval Ramirez, a student at Brigham Young University-Idaho 
 - 👯 I’m looking to collaborate on company focused on developing software solutions that let me improve my knowledge and skills while I give my creativity and team help to collaborate together.
 - ⚡ My goals are to be someone of renown on my field and company, that can take decisions and implement plans that enhance earnings and become the kind of lider that can guide others and specially guide and support my family in all things.
 
-##Technologies and tools
+## Technologies and tools
 
 - Postgre, MySQL
 - Node and Express
@@ -22,6 +22,7 @@ I'm Samuel Yosiaz Sandoval Ramirez, a student at Brigham Young University-Idaho 
 - Here is my LinkedIn profile [www.linkedin.com/in/samuel-yosiaz]
 
 Feel free to explore my repositories, here are some of my best ones.
+
 - Next JS Dashboard [https://github.com/Samuelyosiaz/nextjs-dashboard.git]
 - Cellphone comparator [https://github.com/Samuelyosiaz/wdd330_final-project.git]
 - Library API [https://github.com/Samuelyosiaz/CSE341-project2-Library.git]
